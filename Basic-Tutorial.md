@@ -4,9 +4,9 @@ In this tutorial, we will be going over how to make basic element to create a ca
 
 ## Module Creation
 
-Captivity Events will be able to detect your mod if you have it linked to CE. When linked it will attempt to load pictures/flags/sounds/events from the module into the game.
+Captivity Events will be able to detect your mod when it detects a dependency. CE will attempt to load pictures/flags/sounds/events from the module into the game.
 
-Steps 
+**Steps** 
 1. Navigate to your modules folder (Mount & Blade II Bannerlord\Modules\).
 2. Create a folder called `zNAMEOFMOD` (This will be your module folder).
 3. Create an xml file called `SubModule.xml` (This should contain the content below)
