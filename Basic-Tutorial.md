@@ -1,5 +1,3 @@
-# Basic Tutorial
-
 In this tutorial, we will be going over how to make basic element to create a captive event for the mod.
 
 ## Module Creation
