@@ -38,8 +38,8 @@ Steps
 📂 zNAMEOFMOD
 ┣ 📄 SubModule.xml
 ┣ 📂 Images
-┣ 📂 Events
-┃ ┗ 📄 DefaultExample.xml
+┗ 📂 Events
+  ┗ 📄 DefaultExample.xml
 ```
 
 
@@ -128,3 +128,5 @@ As you may notice it is actually two events. With one event calling another when
     <TriggerEventName>CE_common_example_alt_1</TriggerEventName>
 </Option>
 ```
+
+**WORK IN PROGRESS**
