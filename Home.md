@@ -1,7 +1,14 @@
-Welcome to the CE wiki!
+# Captivity Events 
+⚔️ _Version 1024_ 🗡️
 
-[Basic Tutorial](https://github.com/TheBadListener/TutorialCE/wiki/Basic-Tutorial)  
+## Overview
+This is the wiki for Captivity Events.
 
-[Advanced Tutorial](https://github.com/TheBadListener/TutorialCE/wiki/Advanced-Tutorial)  
+## Table Of Contents 
+* [Basic Tutorial](https://github.com/TheBadListener/TutorialCE/wiki/Basic-Tutorial)  
+  * [Module Creation](https://github.com/TheBadListener/TutorialCE/wiki/Basic-Tutorial#module-creation)  
+  * [Basic Events](https://github.com/TheBadListener/TutorialCE/wiki/Basic-Tutorial#basic-events)  
 
-[Additional Information](https://github.com/TheBadListener/TutorialCE/wiki/Advanced-Tutorial)  
+* [Advanced Tutorial](https://github.com/TheBadListener/TutorialCE/wiki/Advanced-Tutorial)  
+
+* [Additional Information](https://github.com/TheBadListener/TutorialCE/wiki/Advanced-Tutorial)  
