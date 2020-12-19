@@ -11,4 +11,4 @@ This is the wiki for Captivity Events.
 
 * [Advanced Tutorial](https://github.com/TheBadListener/TutorialCE/wiki/Advanced-Tutorial)  
 
-* [Additional Information](https://github.com/TheBadListener/TutorialCE/wiki/Advanced-Tutorial)  
+* [Additional Information](https://github.com/TheBadListener/TutorialCE/wiki/Additional-Information)  
