@@ -2,9 +2,50 @@
 
 In this tutorial, we will be going over how to make basic element to create a captive event for the mod.
 
+## Module Creation
+
+Captivity Events will be able to detect your mod if you have it linked to CE. When linked it will attempt to load pictures/flags/sounds/events from the module into the game.
+
+Steps 
+1. Navigate to your modules folder (Mount & Blade II Bannerlord\Modules\).
+2. Create a folder called `zNAMEOFMOD` (This will be your module folder).
+3. Create an xml file called `SubModule.xml` (This should contain the content below)
+```XML
+<!-- SubModule.xml -->
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="NAME OF MOD" />
+  <Id value="zNAMEOFMOD" />
+  <Version value="v1.0.0" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Native" />
+    <DependedModule Id="SandBoxCore" />
+    <DependedModule Id="Sandbox" />
+    <DependedModule Id="CustomBattle" />
+    <DependedModule Id="StoryMode" />
+    <DependedModule Id="zCaptivityEvents" />
+  </DependedModules>
+  <SubModules>
+  </SubModules>
+</Module>
+```
+4. Create `Images` and `Events` folders inside of the `zNAMEOFMOD` folder.
+5. Inside of the `Events` folder create a file called `DefaultExample.xml`
+```c
+// Your file structure should look like this
+📂 zNAMEOFMOD
+┣ 📄 SubModule.xml
+┣ 📂 Images
+┣ 📂 Events
+┃ ┗ 📄 DefaultExample.xml
+```
+
+
 ## Basic Events
 
-Here is a sample of a basic captivity event.
+Here is a sample of a basic captivity event. You can copy and paste this into `DefaultExample.xml`.
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
@@ -13,7 +54,6 @@ Here is a sample of a basic captivity event.
     <!-- SampleEvent -->
     <CEEvent>
         <Name>CE_common_example_1</Name>
-     
         <Text>Event Text Here.</Text>
         <BackgroundName>CE_custom_background</BackgroundName>
         <MultipleRestrictedListOfFlags>
