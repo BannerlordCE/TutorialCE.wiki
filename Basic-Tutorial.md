@@ -18,12 +18,7 @@ Captivity Events will be able to detect your mod when it detects a dependency. C
   <SingleplayerModule value="true" />
   <MultiplayerModule value="false" />
   <DependedModules>
-    <DependedModule Id="Native" DependentVersion="e1.5.6" />
-    <DependedModule Id="SandBoxCore" DependentVersion="e1.5.6"/>
-    <DependedModule Id="Sandbox" DependentVersion="e1.5.6"/>
-    <DependedModule Id="CustomBattle" DependentVersion="e1.5.6"/>
-    <DependedModule Id="StoryMode" DependentVersion="e1.5.6"/>
-    <DependedModule Id="zCaptivityEvents" DependentVersion="v1.5.6.1024"/>
+    <DependedModule Id="zCaptivityEvents" DependentVersion="v1.5.8.1027"/>
   </DependedModules>
   <SubModules>
   </SubModules>
