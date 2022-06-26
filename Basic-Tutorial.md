@@ -18,7 +18,7 @@ Captivity Events will be able to detect your mod when it detects a dependency. C
   <SingleplayerModule value="true" />
   <MultiplayerModule value="false" />
   <DependedModules>
-    <DependedModule Id="zCaptivityEvents" DependentVersion="v1.5.8.1027"/>
+    <DependedModule Id="zCaptivityEvents" DependentVersion="v1.8.0.1035"/>
   </DependedModules>
   <SubModules>
   </SubModules>
@@ -31,8 +31,13 @@ Captivity Events will be able to detect your mod when it detects a dependency. C
 📂 zNAMEOFMOD
 ┣ 📄 SubModule.xml
 ┣ 📂 Images
-┗ 📂 Events
-  ┗ 📄 DefaultExample.xml
+┣ 📂 Events
+┃ ┗ 📄 **DefaultExample.xml**
+┗ 📂 ModuleData
+  ┗ 📂 Languages
+    ┗ 📂 English
+      ┣ 📄 language_data.xml
+      ┗ 📄 DefaultExample.xml
 ```
 
 
