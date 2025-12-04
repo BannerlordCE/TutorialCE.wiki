@@ -29,8 +29,8 @@ Options define interactive player decisions and their results.
 | `AttemptEscape` | Escape roll |
 | `Escape` | Guaranteed escape |
 | `StartBattle` | Initiates combat |
-| `Continue` | Closes event |
-| `Trade` | Opens trade menu |
+| `Continue` | Empty Icon |
+| `Trade` | Trade Icon |
 | `Strip` | Clothing modification |
 
 ---
