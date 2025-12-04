@@ -15,8 +15,9 @@ Captivity Events will be able to detect your mod when it detects a dependency. C
   <Name value="NAME OF MOD" />
   <Id value="zNAMEOFMOD" />
   <Version value="v1.0.0" />
-  <SingleplayerModule value="true" />
-  <MultiplayerModule value="false" />
+  <ModuleType value="Community" />
+  <ModuleCategory
+    value="Singleplayer" />
   <DependedModules>
     <DependedModule Id="zCaptivityEvents" DependentVersion="v1.3.9.1210"/>
   </DependedModules>
