@@ -1,22 +1,20 @@
 # CEEvents Advanced Documentation
 
-Welcome to the advanced CEEvents documentation.  
-This wiki explains everything required to author high-quality CEEvents, including:
+This wiki explains all advanced CEEvents systems used by the CE mod, including:
 
-- Event structure
-- Requirements system
-- Options and consequences
-- Background logic
-- Progress and delay events
-- Battle, scene, and teleport systems
-- Spawning troops and heroes
-- Skills and traits
-- Companion and terrain requirements
-- Programmatic C# event generation
+- Event structure  
+- Requirement system  
+- Options and consequences  
+- Background logic  
+- Progress and delay events  
+- Battle, scene, and teleport systems  
+- Spawning troops and heroes  
+- Skills and traits  
+- Companion and terrain requirements  
 
 ---
 
-## 📚 Documentation Index
+## Documentation Index
 
 ### Core System
 - [Event Categories & Structure](Event-Categories-and-Structure.md)
@@ -33,14 +31,11 @@ This wiki explains everything required to author high-quality CEEvents, includin
 - [Terrain & Companions](Terrain-and-Companions.md)
 - [Spawn Logic](Spawn-Logic.md)
 
-### Practical Tools
+### Practical Example
 - [Complete Advanced Example](Complete-Advanced-Example.md)
-- [C# Event Generator](CSharp-Event-Generator.md)
 
 ---
 
 ## Recommended Starting Point
 
-If you are new to CEEvents, begin here:
-
-➡️ **[Event Categories & Structure](Event-Categories-and-Structure.md)**  
+➡️ **[Event Categories & Structure](Event-Categories-and-Structure.md)**
