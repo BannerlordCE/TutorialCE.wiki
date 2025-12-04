@@ -28,8 +28,8 @@ CEEvents may define static, weighted, or animated backgrounds.
 ```xml
 <BackgroundAnimation>
     <BackgroundName>torch_flicker</BackgroundName>
-<BackgroundName>torch_flicker</BackgroundName>
-<BackgroundName>torch_flicker</BackgroundName>
+    <BackgroundName>torch_flicker_2</BackgroundName>
+    <BackgroundName>torch_flicker_3</BackgroundName>
 </BackgroundAnimation>
 <BackgroundAnimationSpeed>1.5</BackgroundAnimationSpeed>
 ```
