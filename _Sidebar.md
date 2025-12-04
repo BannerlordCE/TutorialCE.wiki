@@ -1,4 +1,7 @@
 # Table Of Contents
+
+## [XSD] (https://github.com/TheBadListener/TutorialCE/wiki/Additional-Information)  
+
 ## [Basic Tutorial](https://github.com/TheBadListener/TutorialCE/wiki/Basic-Tutorial)  
 [Module Creation](https://github.com/TheBadListener/TutorialCE/wiki/Basic-Tutorial#module-creation)  
 [Basic Events](https://github.com/TheBadListener/TutorialCE/wiki/Basic-Tutorial#basic-events)
