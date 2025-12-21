@@ -1,5 +1,4 @@
 # Captivity Events 
-⚔️ _Version 1300_ 🗡️
 
 ## Overview
 This is the wiki for Captivity Events.  
